@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Tahsina Mamun Niha</h1>
 <h3 align="center">A passionate frontend developer from BD</h3>
 
-- 🔭 I’m currently working on [StudioSpace](https://github.com/tniha10/studiospace)
+- 🔭 I’m currently working on [BeautyNest](https://github.com/tniha10/salonbook-client)
 
 - 🌱 I’m currently learning **JWT authentication, role-based middleware and full-stack deployment (React, Node, Express, MongoDB)**
 
