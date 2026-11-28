@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **tahsinamamun10@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1iZ7dYdTu5J3-UcRVRZAvXEWGE2-ccjd5/view?usp=sharing](https://drive.google.com/file/d/1iZ7dYdTu5J3-UcRVRZAvXEWGE2-ccjd5/view?usp=sharing)
+- 📄 Know about my experiences [https://drive.google.com/file/d/1iZ7dYdTu5J3-UcRVRZAvXEWGE2-ccjd5/view?usp=sharing](https://drive.google.com/file/d/1uLFAI3OctdIR3qimn6OrPP3Gryo7sdx1/view?usp=sharing)
 
 - ⚡ Fun fact **I am an avid book reader.**
 
