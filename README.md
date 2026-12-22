@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **JWT authentication, role-based middleware and full-stack deployment (React, Node, Express, MongoDB)**
 
-- 👨‍💻 All of my projects are available at [https://my-portfolio-niha23.vercel.app/](https://my-portfolio-red-six-27.vercel.app/)
+- 👨‍💻 All of my projects are available at [https://my-portfolio-red-six-27.vercel.app/]
 
 - 📫 How to reach me **tahsinamamun10@gmail.com**
 
